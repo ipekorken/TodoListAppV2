@@ -1,4 +1,4 @@
-package com.todolistappv2
+package com.tigonproject.todolistapp
 
 import android.app.Application
 import com.facebook.react.PackageList

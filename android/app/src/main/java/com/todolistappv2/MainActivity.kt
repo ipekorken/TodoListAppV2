@@ -1,4 +1,4 @@
-package com.todolistappv2
+package com.tigonproject.todolistapp
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

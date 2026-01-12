@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951260276506",
+    "project_id": "tigontodoapp",
+    "storage_bucket": "tigontodoapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951260276506:android:b794ea34ae6ff75892aea3",
+        "android_client_info": {
+          "package_name": "com.tigonproject.todolistapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQmyoDzfBU-wpCqaurpI3cwnfPqhyELuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
